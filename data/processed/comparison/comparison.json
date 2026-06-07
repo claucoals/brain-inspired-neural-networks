@@ -1,0 +1,43 @@
+{
+  "connection_table": [
+    {
+      "ruolo": "forward V1 -> V5",
+      "dcm_valore": 0.3569012561877138,
+      "pc_peso": "E1",
+      "pc_valore": -0.49566105008125305
+    },
+    {
+      "ruolo": "forward V5 -> SPC",
+      "dcm_valore": 0.5164584511640796,
+      "pc_peso": "E2",
+      "pc_valore": 3.081303834915161
+    },
+    {
+      "ruolo": "backward V5 -> V1",
+      "dcm_valore": 2.3367705717533616,
+      "pc_peso": "D1",
+      "pc_valore": -4.209291458129883
+    },
+    {
+      "ruolo": "backward SPC -> V5",
+      "dcm_valore": -1.053344175291385,
+      "pc_peso": "D2",
+      "pc_valore": 3.031010866165161
+    }
+  ],
+  "structural_agreement": {
+    "n_coppie": 4,
+    "segni_concordanti": 1
+  },
+  "representation_similarity": {
+    "corr_h_v5_con_v5_osservato": -0.8714095388554823,
+    "corr_h_spc_con_spc_osservato": -0.7215613307897271,
+    "corr_h_v5_con_h_spc": 0.9996174362529485,
+    "r2_h_v5_spiegato_da_v1": 0.9953375719297637,
+    "r2_h_spc_spiegato_da_v1": 0.9908195476247179
+  },
+  "dcm_only": {
+    "attention_modulation_V1_to_V5": 0.19946899642891694,
+    "driving_input_Photic_to_V1": 0.03619306652109428
+  }
+}
